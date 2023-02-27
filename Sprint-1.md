@@ -1,6 +1,15 @@
 # Sprint Planning
 
-something here
+**Sprint goal**: something here
+
+**Sprint Requirements**:
+
+| User Story Title  | Priority (MoSCoW) |
+| ----------------- | ----------------- |
+| Header            | Must Have         |
+| Paragraph         | Must Have         |
+| Header            | Must Have         |
+| Paragraph         | Should Have       |
 
 # Sprint Review
 
