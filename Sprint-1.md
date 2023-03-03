@@ -33,9 +33,8 @@
 
 # Sprint Retrospective
 
-| What went well                                 | What didn't go well                            | Improvements for next sprint                   |
-| ---------------------------------------------- | ---------------------------------------------- | ---------------------------------------------- |
-| Great progress with understanding and implementation of LoB principles/libraries | Branch merging at the conclusion of the sprint caused issues | some improvements should go here
+| What went well                                 | What didn't go well                            | Actions/Improvements for next sprint          |
+| ---------------------------------------------- | ---------------------------------------------- | --------------------------------------------- |
+| Great progress with understanding and implementation of LoB principles/libraries | Branch merging at the conclusion of the sprint caused issues | Requirements/User Stories to be broken into smaller modular requirements 
 | Complete delivery of all planned requirements for the sprint | Further research required into stable APIs for use stories that will be addressed in future sprints | 
-|                                            | 
-|                                            | 
+| Positive feedback on delivered functionality with small amounts of easily achievable functional improvements |
