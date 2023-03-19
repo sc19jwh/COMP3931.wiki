@@ -1,40 +1,43 @@
 # Sprint Planning
 
-**Sprint goal**: Create a MVP (Minimum viable product) application that allows users to configure a basic interrail trip.
+**Sprint goal**: Build upon the MVP (Minimum viable product) application through the integration of external web services, map visualisations and route more complex planning features.
 
 **Sprint Requirements**:
 
 | User Story Title                                   | Priority (MoSCoW) |
 | -------------------------------------------------- | ----------------- |
-| Register users                                     | Must Have         |
-| User login                                         | Must Have         |
-| Configure destination on trip itinerary            | Must Have         |
-| Present currency conversions                       | Should Have       |
+| Configure train routes                             | Must Have         |
+| Configure ferry routes                             | Must Have         |
+| Store flight information                           | Must Have         |
+| User profile building                              | Must Have         |
+| Search for flights                                 | Should Have       |
+| Search for hotels                                  | Should Have       |
+| Display train/ferry schedules                      | Could Have        |
 
 # Sprint Review
 
 **Sprint goal**: Achieved Successfully.
 
-**Delivery of requirements**: (4/4)
+**Delivery of requirements**: (7/8)
 
-| User Story Title                                   | Delivered? |
-| -------------------------------------------------- | ---------- |
-| Register users                                     | Yes        |
-| User login                                         | Yes        |
-| Configure destination on trip itinerary            | Yes        |
-| Present currency conversions                       | Yes        |
+| User Story Title                                   | Delivered?           |
+| -------------------------------------------------- | -------------------- |
+| Configure train routes                             | Yes                  |
+| Configure ferry routes                             | Yes                  |
+| Store flight information                           | Yes                  |
+| User profile building                              | Yes                  |
+| Search for flights                                 | Yes                  |
+| Search for hotels                                  | Yes                  |
+| Display train/ferry schedules                      | No (explained below) |
 
-**Feedback** (_feedback was gained from users on the basis that this is a MVP, thus feedback was focused on the delivered requirements so far as opposed to what is missing_): 
-- User friendly login and register system.
-- Currency conversion feature should be customizable by amount.
-- Initial colour schemes and layouts pose no problem.
-- Itineraries should be sorted by date
-- Destination end dates should default to the day after the start date and then the user can change - end dates should not be able to be after start dates.
+_Issue was removed as it is not possible to implement the functionality:_
+_- Original APIs not stable and no longer supported_
+_- Scraping timetables from other websites is not possible and or against the terms of service_
+
+**Feedback**: 
+- fill in here
 
 # Sprint Retrospective
 
 | What went well                                 | What didn't go well                            | Actions/Improvements for next sprint          |
 | ---------------------------------------------- | ---------------------------------------------- | --------------------------------------------- |
-| Great progress with understanding and implementation of LoB principles/libraries | Branch merging at the conclusion of the sprint caused issues | Requirements/User Stories to be broken into smaller modular requirements 
-| Complete delivery of all planned requirements for the sprint | Further research required into stable APIs for use stories that will be addressed in future sprints | 
-| Positive feedback on delivered functionality with small amounts of easily achievable functional improvements |
