@@ -35,9 +35,14 @@ _- Original APIs not stable and no longer supported_
 _- Scraping timetables from other websites is not possible and or against the terms of service_
 
 **Feedback**: 
-- fill in here
+- Flights with connections need to be supported
+- Mapping needs to be presented in a more user friendly manner
+- Hotel and flight searches need to be better limited and optimised depending on device screen size
+- The web application differs between styling approaches, a consistent styling would be preferred
 
 # Sprint Retrospective
 
 | What went well                                 | What didn't go well                            | Actions/Improvements for next sprint          |
 | ---------------------------------------------- | ---------------------------------------------- | --------------------------------------------- |
+| Implementation of external services successful throughout web application | User story not implemented due to factors outside of developer control | Styling to be considered as a primary consideration in all development as well as just functionality | 
+User stories broken down into more manageable chunks of development | Styling not considered as high priority meaning there is a larger requirement for focus upon this in the final sprint |
