@@ -4,7 +4,7 @@ This repository includes all project files besides 2x API private keys - the app
 
 Build instructions for running the web application locally are included below.
 
-## Build Instructions
+# Build Instructions
 
 1. Clone this repository
 2. Create a virtual environment using `python -m virtualenv venv`
