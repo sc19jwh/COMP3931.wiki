@@ -1,12 +1,10 @@
-# COMP3931 Individual Project
-
 This is the code repository for COMP3931 Individual Project by Jack Howkins (sc19jwh).
 
 This repository includes all project files besides 2x API private keys - the application will still function without these keys but will not have access to the features that require API access. The project has been deployed to <a href="railwizard.python.anywhere.com" target="_blank">railwizard.python.anywhere.com</a> with full API functionality - this is the easiest way to access and use the web application.
 
 Build instructions for running the web application locally are included below.
 
-# Build Instructions
+## Build Instructions
 
 1. Clone this repository
 2. Create a virtual environment using `python -m virtualenv venv`
